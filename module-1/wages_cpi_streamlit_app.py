@@ -6,6 +6,8 @@ from snowflake.snowpark.context import get_active_session
 # Get the current credentials
 session = get_active_session()
 
+print('test')
+
 # Create references to the tables
 monthly_cpi_table = session.table("wages_cpi.data.monthly_cpi_usa")
 annual_wages_cpi_table = session.table("wages_cpi.data.annual_wages_cpi_usa")
